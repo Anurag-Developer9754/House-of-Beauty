@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>House of Beauty — Indore's Premier Beauty Destination</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Page Loader -->
+  <div class="page-loader" id="pageLoader">
+    <div class="loader-content">
+      <div class="loader-logo">House of Beauty</div>
+      <div class="loader-bar"><div class="loader-fill" id="loaderFill"></div></div>
+      <p class="loader-location">South Tukoganj · Indore</p>
+    </div>
+  </div>
+
+  <!-- Custom Cursor -->
+  <div class="cursor-dot" id="cursorDot"></div>
+  <div class="cursor-ring" id="cursorRing"></div>
+
+  <!-- ======= HEADER ======= -->
+  <header id="siteHeader">
+    <div class="header-wrap">
+      <a href="#" class="site-logo">
+        <div class="logo-circle">
+          <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="20" cy="20" r="19" stroke="#b8965a" stroke-width="1"/>
+            <text x="20" y="26.5" text-anchor="middle" font-family="Playfair Display, serif" font-size="17" fill="#b8965a" font-style="italic" font-weight="500">H</text>
+          </svg>
+        </div>
+        <div class="logo-text">
+          <span class="logo-name">House of Beauty</span>
+          <span class="logo-loc">South Tukoganj · Indore</span>
+        </div>
+      </a>
+
+      <nav class="main-nav" id="mainNav">
+        <a href="#about" class="nav-link">About</a>
+        <a href="#categories" class="nav-link">Collections</a>
+        <a href="#brands" class="nav-link">Brands</a>
+        <a href="#gallery" class="nav-link">Gallery</a>
+        <a href="#reviews" class="nav-link">Reviews</a>
+        <a href="#contact" class="nav-link btn-nav">Visit Store</a>
+      </nav>
+
+      <button class="burger" id="burgerBtn" aria-label="Toggle menu">
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ======= HERO ======= -->
+  <section class="hero" id="hero">
+    <div class="hero-bg">
+      <img
+        src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?w=1920&q=90&auto=format&fit=crop"
+        alt="Premium cosmetics display"
+        class="hero-bg-img"
+      />
+      <div class="hero-veil"></div>
+    </div>
+
+    <div class="hero-inner">
+      <p class="hero-eyebrow" data-reveal>South Tukoganj · Indore</p>
+      <h1 class="hero-title" data-reveal data-delay="150">
+        Where Every<br>
+        <em>Woman Shines</em>
+      </h1>
+      <p class="hero-desc" data-reveal data-delay="300">
+        Cosmetics &nbsp;·&nbsp; Jewellery &nbsp;·&nbsp; Fragrances &nbsp;·&nbsp; Skincare<br>
+        All genuine. All premium. All in one place.
+      </p>
+      <div class="hero-actions" data-reveal data-delay="450">
+        <a href="#categories" class="btn-gold">Explore Collections</a>
+        <a href="#contact" class="btn-outline">Get Directions</a>
+      </div>
+    </div>
+
+    <div class="hero-metrics" data-reveal data-delay="600">
+      <div class="metric">
+        <b class="count-up" data-target="4.8" data-decimal>0</b>
+        <sup>★</sup>
+        <span>Google Rating</span>
+      </div>
+      <div class="metric-div"></div>
+      <div class="metric">
+        <b class="count-up" data-target="202">0</b>
+        <sup>+</sup>
+        <span>Verified Reviews</span>
+      </div>
+      <div class="metric-div"></div>
+      <div class="metric">
+        <b class="count-up" data-target="50">0</b>
+        <sup>+</sup>
+        <span>Premium Brands</span>
+      </div>
+    </div>
+
+    <div class="scroll-cue">
+      <div class="scroll-mouse">
+        <div class="scroll-ball"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======= ABOUT ======= -->
+  <section class="about sec" id="about">
+    <div class="container">
+      <div class="about-grid">
+
+        <div class="about-images">
+          <div class="ai-main" data-reveal>
+            <img
+              src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?w=800&q=85&auto=format&fit=crop"
+              alt="Beauty products arrangement"
+            />
+          </div>
+          <div class="ai-thumb" data-reveal data-delay="200">
+            <img
+              src="https://images.unsplash.com/photo-1571781926291-c477ebfd024b?w=500&q=85&auto=format&fit=crop"
+              alt="Cosmetics close up"
+            />
+          </div>
+          <div class="ai-rating" data-reveal data-delay="300">
+            <span class="air-score">4.8</span>
+            <span class="air-stars">★★★★★</span>
+            <span class="air-count">202 Reviews</span>
+          </div>
+        </div>
+
+        <div class="about-text">
+          <p class="eyebrow" data-reveal>Our Story</p>
+          <h2 class="sec-title" data-reveal data-delay="100">
+            Indore's Most Trusted<br><em>Beauty Destination</em>
+          </h2>
+          <p class="para" data-reveal data-delay="200">
+            Nestled in the heart of South Tukoganj, House of Beauty brings together the finest cosmetics, premium fragrances, statement jewellery, and skincare — all under one roof, all genuinely authentic.
+          </p>
+          <p class="para" data-reveal data-delay="300">
+            We believe every woman deserves access to world-class beauty. That is why we stock only verified products from the brands you love — at prices that make luxury truly accessible.
+          </p>
+          <ul class="feature-list" data-reveal data-delay="400">
+            <li>
+              <svg width="16" height="16" viewBox="0 0 16 16"><circle cx="8" cy="8" r="7.5" stroke="#b8965a"/><path d="M5 8l2 2 4-4" stroke="#b8965a" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg>
+              100% Genuine &amp; Authentic Products
+            </li>
+            <li>
+              <svg width="16" height="16" viewBox="0 0 16 16"><circle cx="8" cy="8" r="7.5" stroke="#b8965a"/><path d="M5 8l2 2 4-4" stroke="#b8965a" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg>
+              Expert In-Store Beauty Guidance
+            </li>
+            <li>
+              <svg width="16" height="16" viewBox="0 0 16 16"><circle cx="8" cy="8" r="7.5" stroke="#b8965a"/><path d="M5 8l2 2 4-4" stroke="#b8965a" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg>
+              Best Price Guarantee on All Products
+            </li>
+            <li>
+              <svg width="16" height="16" viewBox="0 0 16 16"><circle cx="8" cy="8" r="7.5" stroke="#b8965a"/><path d="M5 8l2 2 4-4" stroke="#b8965a" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg>
+              Open Every Day · 11:30 AM – 10:00 PM
+            </li>
+          </ul>
+          <a href="#contact" class="btn-gold" data-reveal data-delay="500">Visit Us Today</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ======= CATEGORIES ======= -->
+  <section class="categories sec bg-cream" id="categories">
+    <div class="container">
+      <div class="sec-head" data-reveal>
+        <p class="eyebrow">What We Offer</p>
+        <h2 class="sec-title">Our <em>Collections</em></h2>
+      </div>
+      <div class="cat-grid">
+
+        <article class="cat-card" data-reveal data-delay="0">
+          <div class="cat-photo">
+            <img src="https://images.unsplash.com/photo-1631729371254-42c2892f0e6e?w=700&q=80&auto=format&fit=crop" alt="Cosmetics" />
+            <div class="cat-photo-veil"></div>
+          </div>
+          <div class="cat-info">
+            <h3>Cosmetics</h3>
+            <p>Foundations, lipsticks, eyeshadows, blush, bronzers, and full-face essentials.</p>
+            <span class="cat-more">View more &rarr;</span>
+          </div>
+        </article>
+
+        <article class="cat-card" data-reveal data-delay="100">
+          <div class="cat-photo">
+            <img src="https://images.unsplash.com/photo-1611652022419-a9419f74343d?w=700&q=80&auto=format&fit=crop" alt="Imitation Jewellery" />
+            <div class="cat-photo-veil"></div>
+          </div>
+          <div class="cat-info">
+            <h3>Imitation Jewellery</h3>
+            <p>Earrings, necklaces, bangles, and sets for every occasion and outfit.</p>
+            <span class="cat-more">View more &rarr;</span>
+          </div>
+        </article>
+
+        <article class="cat-card" data-reveal data-delay="200">
+          <div class="cat-photo">
+            <img src="https://videos.openai.com/az/vg-assets/task_01kktq7484e5nsw97pvfhbvz69%2F1773644539_img_1.webp?se=2026-03-20T00%3A00%3A00Z&sp=r&sv=2026-02-06&sr=b&skoid=5e5fc900-07cf-43e7-ab5b-314c0d877bb0&sktid=a48cca56-e6da-484e-a814-9c849652bcb3&skt=2026-03-15T16%3A18%3A53Z&ske=2026-03-22T16%3A23%3A53Z&sks=b&skv=2026-02-06&sig=Q6NnTugYm24H6D%2BgZaV4ST5cvQMuTvpWefuCvcdFqMs%3D&ac=oaivgprodscus2" alt="Perfumes" />
+            <div class="cat-photo-veil"></div>
+          </div>
+          <div class="cat-info">
+            <h3>Perfumes</h3>
+            <p>Fresh florals, rich orientals, and everything in between. Find your scent.</p>
+            <span class="cat-more">View more &rarr;</span>
+          </div>
+        </article>
+
+        <article class="cat-card" data-reveal data-delay="0">
+          <div class="cat-photo">
+            <img src="https://videos.openai.com/az/vg-assets/assets%2Ftask_01jv1n6e93ea58jf9mq3pvxkek%2F1747033791_img_1.webp?se=2026-03-20T00%3A00%3A00Z&sp=r&sv=2026-02-06&sr=b&skoid=5e5fc900-07cf-43e7-ab5b-314c0d877bb0&sktid=a48cca56-e6da-484e-a814-9c849652bcb3&skt=2026-03-15T16%3A18%3A53Z&ske=2026-03-22T16%3A23%3A53Z&sks=b&skv=2026-02-06&sig=FEGhAB53854lSOWTvVSOS3Wyes8qozkY9I%2BR8/6zKec%3D&ac=oaivgprodscus" alt="Skincare" />
+            <div class="cat-photo-veil"></div>
+          </div>
+          <div class="cat-info">
+            <h3>Skincare</h3>
+            <p>Cleansers, serums, moisturisers, and treatments for every skin type.</p>
+            <span class="cat-more">View more &rarr;</span>
+          </div>
+        </article>
+
+        <article class="cat-card" data-reveal data-delay="100">
+          <div class="cat-photo">
+            <img src="https://images.unsplash.com/photo-1583744946564-b52ac1c389c8?w=700&q=80&auto=format&fit=crop" alt="Jockey" />
+            <div class="cat-photo-veil"></div>
+          </div>
+          <div class="cat-info">
+            <h3>Jockey</h3>
+            <p>Premium comfort innerwear and athleisure for the whole family.</p>
+            <span class="cat-more">View more &rarr;</span>
+          </div>
+        </article>
+
+        <article class="cat-card" data-reveal data-delay="200">
+          <div class="cat-photo">
+            <img src="https://images.unsplash.com/photo-1512436991641-6745cdb1723f?w=700&q=80&auto=format&fit=crop" alt="Gift Sets" />
+            <div class="cat-photo-veil"></div>
+          </div>
+          <div class="cat-info">
+            <h3>Gift Sets</h3>
+            <p>Curated hampers for birthdays, weddings, and every celebration.</p>
+            <span class="cat-more">View more &rarr;</span>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ======= BRANDS ======= -->
+  <section class="brands-sec sec" id="brands">
+    <div class="container">
+      <div class="sec-head" data-reveal>
+        <p class="eyebrow">Trusted Names</p>
+        <h2 class="sec-title">Brands We <em>Carry</em></h2>
+      </div>
+    </div>
+    <div class="marquee-block">
+      <div class="mq-fade left"></div>
+      <div class="mq-fade right"></div>
+      <div class="mq-row">
+        <div class="mq-items" id="mq1">
+          <span>L'Oréal Paris</span>
+          <span>Shills</span>
+          <span>Jockey</span>
+          <span>Maybelline</span>
+          <span>Lakme</span>
+          <span>Revlon</span>
+          <span>NYX Professional</span>
+          <span>Neutrogena</span>
+          <span>Biotique</span>
+          <span>Himalaya</span>
+          <span>Faces Canada</span>
+          <span>Sugar Cosmetics</span>
+          <span>L'Oréal Paris</span>
+          <span>Shills</span>
+          <span>Jockey</span>
+          <span>Maybelline</span>
+          <span>Lakme</span>
+          <span>Revlon</span>
+          <span>NYX Professional</span>
+          <span>Neutrogena</span>
+          <span>Biotique</span>
+          <span>Himalaya</span>
+          <span>Faces Canada</span>
+          <span>Sugar Cosmetics</span>
+        </div>
+      </div>
+      <div class="mq-row">
+        <div class="mq-items rev" id="mq2">
+          <span>Colorbar</span>
+          <span>Elle 18</span>
+          <span>Plum</span>
+          <span>Minimalist</span>
+          <span>Mamaearth</span>
+          <span>WOW Skin Science</span>
+          <span>Beardo</span>
+          <span>Park Avenue</span>
+          <span>Engage</span>
+          <span>Wild Stone</span>
+          <span>Nivea</span>
+          <span>Vaseline</span>
+          <span>Colorbar</span>
+          <span>Elle 18</span>
+          <span>Plum</span>
+          <span>Minimalist</span>
+          <span>Mamaearth</span>
+          <span>WOW Skin Science</span>
+          <span>Beardo</span>
+          <span>Park Avenue</span>
+          <span>Engage</span>
+          <span>Wild Stone</span>
+          <span>Nivea</span>
+          <span>Vaseline</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======= GALLERY ======= -->
+  <section class="gallery-sec sec bg-cream" id="gallery">
+    <div class="container">
+      <div class="sec-head" data-reveal>
+        <p class="eyebrow">Inside the Store</p>
+        <h2 class="sec-title">A World of <em>Beauty</em></h2>
+      </div>
+      <div class="gallery-mosaic">
+        <div class="gm-item tall" data-reveal>
+          <img src="https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?w=900&q=85&auto=format&fit=crop" alt="Premium cosmetics"/>
+          <div class="gm-label">Premium Cosmetics</div>
+        </div>
+        <div class="gm-item" data-reveal data-delay="100">
+          <img src="https://videos.openai.com/az/vg-assets/assets%2Ftask_01jvvdzfy9fy3s229p9xfz90z4%2F1747898662_img_1.webp?se=2026-03-20T00%3A00%3A00Z&sp=r&sv=2026-02-06&sr=b&skoid=5e5fc900-07cf-43e7-ab5b-314c0d877bb0&sktid=a48cca56-e6da-484e-a814-9c849652bcb3&skt=2026-03-15T16%3A18%3A53Z&ske=2026-03-22T16%3A23%3A53Z&sks=b&skv=2026-02-06&sig=N7uiVpKEH8F1wrvj%2B771FkZ8sG8qFfSvoJiekPrFSck%3D&ac=oaivgprodscus" alt="Jewellery"/>
+          <div class="gm-label">Jewellery</div>
+        </div>
+        <div class="gm-item" data-reveal data-delay="150">
+          <img src="https://images.unsplash.com/photo-1563170351-be82bc888aa4?w=700&q=85&auto=format&fit=crop" alt="Fragrances"/>
+          <div class="gm-label">Fragrances</div>
+        </div>
+        <div class="gm-item wide" data-reveal data-delay="200">
+          <img src="https://videos.openai.com/az/vg-assets/assets%2Ftask_01jv1n6e93ea58jf9mq3pvxkek%2F1747033791_img_1.webp?se=2026-03-20T00%3A00%3A00Z&sp=r&sv=2026-02-06&sr=b&skoid=5e5fc900-07cf-43e7-ab5b-314c0d877bb0&sktid=a48cca56-e6da-484e-a814-9c849652bcb3&skt=2026-03-15T16%3A18%3A53Z&ske=2026-03-22T16%3A23%3A53Z&sks=b&skv=2026-02-06&sig=FEGhAB53854lSOWTvVSOS3Wyes8qozkY9I%2BR8/6zKec%3D&ac=oaivgprodscus" alt="Skincare"/>
+          <div class="gm-label">Skincare</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======= REVIEWS ======= -->
+  <section class="reviews-sec sec" id="reviews">
+    <div class="container">
+      <div class="sec-head" data-reveal>
+        <p class="eyebrow">Real Words</p>
+        <h2 class="sec-title">What Customers <em>Say</em></h2>
+      </div>
+
+      <div class="g-rating-bar" data-reveal>
+        <div class="grb-num">4.8</div>
+        <div class="grb-right">
+          <div class="grb-stars">★★★★★</div>
+          <p>Based on 202 reviews on Google Maps</p>
+        </div>
+      </div>
+
+      <div class="rv-grid">
+        <div class="rv-card" data-reveal data-delay="0">
+          <div class="rv-stars">★★★★★</div>
+          <blockquote>"Quick service and amazing products. Had a great experience at House of Beauty — highly recommended to everyone."</blockquote>
+          <div class="rv-who">
+            <div class="rv-av">P</div>
+            <div class="rv-meta"><strong>Priya S.</strong><span>Indore</span></div>
+          </div>
+        </div>
+        <div class="rv-card featured" data-reveal data-delay="100">
+          <div class="rv-stars">★★★★★</div>
+          <blockquote>"Genuine products with great discounts. I am so glad to shop from here — quality is truly 100%."</blockquote>
+          <div class="rv-who">
+            <div class="rv-av">A</div>
+            <div class="rv-meta"><strong>Anjali M.</strong><span>Indore</span></div>
+          </div>
+        </div>
+        <div class="rv-card" data-reveal data-delay="200">
+          <div class="rv-stars">★★★★★</div>
+          <blockquote>"Love all the products here. Staff behaviour was also very nice. Got discount on almost everything I picked."</blockquote>
+          <div class="rv-who">
+            <div class="rv-av">R</div>
+            <div class="rv-meta"><strong>Rahul K.</strong><span>Indore</span></div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ======= HOURS STRIP ======= -->
+  <section class="hours-band">
+    <div class="container hours-band-inner">
+      <div class="hb-text" data-reveal>
+        <h3>Open Every Day of the Week</h3>
+        <p>Monday to Sunday &nbsp;&middot;&nbsp; 11:30 AM – 10:00 PM</p>
+      </div>
+      <a href="tel:+919009410099" class="btn-white" data-reveal>Call: 090094 10099</a>
+    </div>
+  </section>
+
+  <!-- ======= CONTACT ======= -->
+  <section class="contact-sec sec" id="contact">
+    <div class="container">
+      <div class="sec-head" data-reveal>
+        <p class="eyebrow">Come See Us</p>
+        <h2 class="sec-title">Visit Our <em>Store</em></h2>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-details" data-reveal>
+          <div class="cd-row">
+            <div class="cd-label">Address</div>
+            <p>TULSI TOWER, Gita Bhawan Road,<br>Near Hotel Crown Palace,<br>South Tukoganj, Indore — 452001</p>
+          </div>
+          <div class="cd-row">
+            <div class="cd-label">Phone</div>
+            <p><a href="tel:+919009410099">+91 90094 10099</a></p>
+          </div>
+          <div class="cd-row">
+            <div class="cd-label">Hours</div>
+            <p>Monday – Sunday<br>11:30 AM to 10:00 PM</p>
+          </div>
+          <a href="https://maps.google.com/?q=House+of+Beauty+South+Tukoganj+Indore" target="_blank" rel="noopener" class="btn-gold mt24">Open in Google Maps</a>
+        </div>
+        <div class="contact-map" data-reveal data-delay="200">
+          <iframe
+            title="House of Beauty on Google Maps"
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3679.8!2d75.8837!3d22.7190!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3962fdb08daf63f5%3A0x421c18331a4e2fdf!2sHouse%20Of%20Beauty!5e0!3m2!1sen!2sin!4v1"
+            loading="lazy"
+            allowfullscreen
+            referrerpolicy="no-referrer-when-downgrade">
+          </iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======= FOOTER ======= -->
+  <footer class="site-footer">
+    <div class="container footer-row">
+      <div class="footer-brand">
+        <svg width="28" height="28" viewBox="0 0 40 40" fill="none">
+          <circle cx="20" cy="20" r="19" stroke="#b8965a" stroke-width="1"/>
+          <text x="20" y="26.5" text-anchor="middle" font-family="Playfair Display, serif" font-size="17" fill="#b8965a" font-style="italic">H</text>
+        </svg>
+        <div>
+          <span class="fb-name">House of Beauty</span>
+          <span class="fb-loc">South Tukoganj · Indore</span>
+        </div>
+      </div>
+      <p class="footer-copy">&copy; 2025 House of Beauty, Indore. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
